@@ -1,0 +1,66 @@
+body {
+    background-color: #333;
+    color: #eee;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.running-text {
+    width: 100%;
+    font-size: 1.5em;
+    color: #007bff; /* Warna biru */
+    white-space: nowrap;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    padding: 10px 0;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    margin-top: 50px;
+}
+
+#gameCanvas {
+    background-color: #1a1a1a;
+    border: 5px solid #555;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* Efek bayangan */
+}
+
+.controls {
+    margin: 20px 0;
+}
+
+.controls button {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    margin: 0 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #555;
+    color: #eee;
+}
+
+.score-container {
+    margin-top: 10px;
+    font-size: 1.5em;
+}
+
+span#score {
+    font-weight: bold;
+    color: #ffcc00;
+}
+
+footer {
+    position: absolute;
+    bottom: 20px;
+    font-size: 1em;
+    color: #aaa;
+}
